@@ -11,6 +11,7 @@ This is my DSA repo:)
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/VANSHxGIT/LeetCodes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/VANSHxGIT/LeetCodes/tree/master/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/VANSHxGIT/LeetCodes/tree/master/0006-zigzag-conversion) |
 ## Sliding Window
 |  |
 | ------- |
