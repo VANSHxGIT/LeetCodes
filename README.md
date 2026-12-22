@@ -40,4 +40,8 @@ This is my DSA repo:)
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/VANSHxGIT/LeetCodes/tree/master/0005-longest-palindromic-substring) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/VANSHxGIT/LeetCodes/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
