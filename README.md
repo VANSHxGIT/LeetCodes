@@ -22,6 +22,7 @@ This is my DSA repo:)
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/VANSHxGIT/LeetCodes/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/VANSHxGIT/LeetCodes/tree/master/0011-container-with-most-water) |
 ## Binary Search
 |  |
 | ------- |
@@ -34,6 +35,7 @@ This is my DSA repo:)
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/VANSHxGIT/LeetCodes/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/VANSHxGIT/LeetCodes/tree/master/0011-container-with-most-water) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -52,4 +54,8 @@ This is my DSA repo:)
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/VANSHxGIT/LeetCodes/tree/master/0010-regular-expression-matching) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/VANSHxGIT/LeetCodes/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
